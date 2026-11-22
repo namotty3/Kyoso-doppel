@@ -22,19 +22,19 @@ var SCHEDULE_DATA = {
     {
       "id": 108,
       "date": "2026-12-17",
-      "venue": "梅田某所",
+      "venue": "梅田シャングリラ",
       "place": "大阪",
-      "title": "???",
-      "open": "xx:xx",
-      "start": "xx:xx",
-      "advance": 0,
+      "title": "undulation",
+      "open": "18:30",
+      "start": "19:00",
+      "advance": 2500,
       "door": 0,
       "ticket_url": "",
       "streaming_url": "",
       "streaming_price": 0,
-      "feat": "",
+      "feat": "w/ marvel in vain / The Jack Nicolson / ハロルド ",
       "info": "",
-      "flyer": ""
+      "flyer": "images/live/live_20261217.jpeg"
     },
     {
       "id": 107,
