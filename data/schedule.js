@@ -16,7 +16,7 @@ var SCHEDULE_DATA = {
       "streaming_url": "https://premier.twitcasting.tv/bangbooinfo/shopcart/469282",
       "streaming_price": 2500,
       "feat": "w/ RobotMeetRobo / クロメ / 山本新 / 丑03-USHIMITSU- / One last dance(For)Lane boy / and more",
-      "info": "別途Drink代¥700。学割¥2,500。",
+      "info": "学割¥2,500。",
       "flyer": "images/live/live_20270215.jpg"
     },
     {
